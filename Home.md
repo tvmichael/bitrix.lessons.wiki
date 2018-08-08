@@ -1,3 +1,6 @@
+## Bitrix-D7  18.0.0
+[Bitrix-D7 Документация](https://budagov.ru/dev/doc/annotated.html)
+
 ### Кошик (SALE: методы, функции, константы класса)
 
 [Список функций и методов модуля sale](http://bxapi.ru/?module_id=sale&class=CSaleDiscount) 

@@ -1,6 +1,6 @@
 [Home](https://github.com/tvmichael/bitrix.lessons/wiki)
 
-## Bitrix-D7  18.0.0
+## Bitrix-D7  18.0
 
 [ - Документация D7](https://dev.1c-bitrix.ru/api_d7/index.php)
 

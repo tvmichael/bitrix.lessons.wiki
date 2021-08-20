@@ -25,12 +25,8 @@ $sheet->getRowDimension(5)->setRowHeight($item['height']);
 $sheet->mergeCells('A1:B3');
 
 ### //вставить текст в ячейку
-$sheet
-    ->setCellValue('A10', 'Данные пользователя');
+$sheet->setCellValue('A10', 'Данные пользователя');
     
-
-
-
 ### //Рамка, обводка для разных диапазонов
     $styleArray = [
         'borders' => [
@@ -88,12 +84,18 @@ $sheet->setCellValue('A13',$richText);
 
 
 ### //Отдать файл на скачивание в браузер
-$oWriter = IOFactory::createWriter($oSpreadsheet, 'Xlsx');
-header("Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
-header("Content-Disposition: attachment;filename=\"filename.xlsx\"");
-header("Cache-Control: max-age=0");
-$oWriter->save('php://output');
+   $oWriter = IOFactory::createWriter($oSpreadsheet, 'Xlsx');
+
+   header("Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+
+   header("Content-Disposition: attachment;filename=\"filename.xlsx\"");
+
+   header("Cache-Control: max-age=0");
+
+   $oWriter->save('php://output');
+
 
 ### //сохранить на диск
-$oWriter = IOFactory::createWriter($oSpreadsheet, 'Xlsx');
-$oWriter->save('file.xlsx');
+   $oWriter = IOFactory::createWriter($oSpreadsheet, 'Xlsx');
+
+   $oWriter->save('file.xlsx');
